@@ -1,0 +1,7 @@
+{
+  "name": "Petualangan Sahabat Sholeh",
+  "description": "An interactive Islamic educational game for children aged 4-9, featuring Quran quizzes, Islamic knowledge, Arabic learning, and prayer guides.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
